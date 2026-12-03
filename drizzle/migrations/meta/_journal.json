@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796101967644,
+      "tag": "0000_secure_selected_access_and_grading_rules",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796102054268,
+      "tag": "0001_guard_all_client_submission_inserts",
+      "breakpoints": true
+    }
+  ]
+}
